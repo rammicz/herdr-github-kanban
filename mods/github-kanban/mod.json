@@ -1,0 +1,14 @@
+{
+  "place": "none",
+  "title": "GitHub Kanban",
+  "overlay": { "kind": "dialog", "width": 0.95, "height": 0.92 },
+  "palette": [
+    {
+      "title": "GitHub Kanban",
+      "command": "mod.open",
+      "args": { "name": "github-kanban" },
+      "group": "GitHub",
+      "words": "board issues github project tasks"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "herdr-github-kanban",
+  "version": "1.0.0",
+  "description": "A kanban board of a repo's GitHub issues, inside the Herdr desktop app",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:rammicz/herdr-github-kanban",
+  "type": "module",
+  "engines": { "node": ">=22.15" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "check": "herdr-app check mods/github-kanban",
+    "deploy": "node install.js"
+  }
+}

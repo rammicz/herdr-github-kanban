@@ -1,0 +1,4 @@
+# Written by herdr-app next to each mod
+mods/*/gpui-kit.d.ts
+mods/*/jsconfig.json
+node_modules/
